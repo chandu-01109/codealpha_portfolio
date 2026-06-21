@@ -1,0 +1,152 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(12, 12, 69);
+    color: white;
+    font-family: cursive;
+}
+
+.section_1{
+    height: 50px;
+    width: 100%;
+   /* border: 1px solid white;*/
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.tittle{
+    width: 40%;
+    height: 100%;
+    /*border: 1px solid white;*/
+    text-align: center;
+    padding: 2px;
+    font-size: 30px;
+    text-transform: capitalize;
+    font-weight: 700;
+    text-shadow: 2px 3px 5px blue;
+}
+
+.section_2{
+    height: 200px;
+    width: 100%;
+    /*border: 1px solid white;*/
+    margin-top: 15%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.box{
+    width: 400px;
+    height: 100%;
+    border: 1px solid white;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: rgb(41, 17, 63);
+    box-shadow: 0 0 20px  1px white;
+}
+
+.boxes{
+    height: auto;
+    width: auto;
+   border: 1px solid white;
+    padding: 10px 5px;
+    border-radius: 20px;
+    cursor: pointer;
+    text-align: center;
+}
+
+.boxes:hover{
+    background-color: rgb(18, 18, 65);
+    box-shadow: 0 0 3px  3px white;
+    transition: all 0.2s;
+    transform: translateY(-1px);
+}
+
+.boxes a{
+    text-decoration: none;
+    color: white;
+    text-transform: capitalize;
+}
+
+.btn{
+    width: 100%;
+    height: 30px;
+   /* border: 1px solid white;*/
+    margin-top: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn button{
+    padding: 10px;
+    font-size: 15px;
+    border-radius: 30px;
+    border: 1px solid white;
+    background-color: rgb(41, 17, 63);
+    color: white;
+    text-transform: capitalize;
+    font-family: cursive;
+}
+
+.btn a{
+        text-decoration: none;
+        color: white;
+    }
+
+.btn button:hover{
+    background-color: rgb(18, 18, 65);
+    box-shadow: 0 0 3px  3px white;
+    transition: all 0.2s;
+    transform: translateY(-1px);
+}
+
+@media screen and (max-width:426px) {
+    .section_1{
+        height: 50px;
+        width: 100%;
+    }
+
+    .tittle{
+        width: 60%;
+        height: 100%;
+    }
+
+    .section_2{
+        height: 300px;
+        width: 100%;
+       /* border: 1px solid white;*/
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 15%;
+    }
+
+    .box{
+        width: 70%;
+        height: 100%;
+        display: flex;
+        justify-content: center;
+    }
+
+    .btn{
+        margin-top: 25px;
+    }
+
+    .btn a{
+        text-decoration: none;
+        color: white;
+    }
+
+  
+}

@@ -1,0 +1,99 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(17, 17, 71);
+    color: white;
+    font-family: cursive;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    overflow-x: none;
+}
+
+.section_1{
+    width: 100%;
+    height: 40px;
+   /* border: 1px solid white;*/
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.name{
+    height: 100%;
+    width: 60%;
+    /*border: 1px solid white;*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-transform: capitalize;
+    font-size: 16px;
+    font-weight: 700;
+    text-shadow: 2px 3px 5px blue;
+}
+
+.section_2{
+    width: 60%;
+    height: auto;
+    border: 1px solid white;
+    margin-top: 25px;
+    border-radius: 20px;
+    box-shadow: 0 0 20px 10px white;
+}
+
+.box{
+    padding: 10px;
+    text-transform: capitalize;
+}
+
+.button{
+    height: 30px;
+    width: 100%;
+  /*  border: 1px solid white;*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.button button{
+    background-color: rgb(17, 17, 71);
+    color: white;
+    padding: 10px;
+    font-size: 14px;
+    font-family: cursive;
+    text-transform: capitalize;
+    border: 1px solid white;
+    border-radius: 20px;
+}
+
+.button button a{
+    text-decoration: none;
+    color: white;
+}
+
+.button button:hover{
+    transform: translateY(-2px);
+    transition: all 0.2s;
+}
+
+@media screen and (max-width:426px) {
+    .box{
+        font-size: 10px;
+    }
+
+    .section_2{
+        margin-top: 10px;
+    }
+}
+
+
+
+
+
